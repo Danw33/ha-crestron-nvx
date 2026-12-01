@@ -1,8 +1,8 @@
-homeassistant==2026.11.1
+homeassistant==2026.11.3
 # Development checkpoint; replace with a PyPI pin alongside manifest/audit pins at release.
 crestron-nvx @ git+https://github.com/Danw33/py-crestron-nvx.git@743578202723c2bd4dbc7c0c2d665289d42336c1
 pytest-cov==7.1.0
 # Owns the matching pytest and pytest-asyncio pins.
-pytest-homeassistant==2026.11.1
+pytest-homeassistant==2026.11.3
 ruff==0.17.5
 mypy==2.4.1
